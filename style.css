@@ -1,0 +1,538 @@
+/* 페이퍼로지 서체 로컬에서 가져오는 코드 */
+@font-face {
+    font-family: 'Paperlogy-3Light';
+    src: url('font/Paperlogy-3Light.woff') format('woff');
+    font-display: swap;
+}
+/* 페이퍼로지 서체 로컬에서 가져오는 코드 */
+@font-face {
+    font-family: 'Paperlogy-5Medium';
+    src: url('font/Paperlogy-5Medium.woff') format('woff');
+    font-display: swap;
+}
+/* 페이퍼로지 서체 로컬에서 가져오는 코드 */
+@font-face {
+    font-family: 'Paperlogy-7Bold';
+    src: url('font/Paperlogy-7Bold.woff') format('woff');
+    font-display: swap;
+}
+/* 페이퍼로지 서체 로컬에서 가져오는 코드 */
+@font-face {
+    font-family: 'Paperlogy-8ExtraBold';
+    src: url('font/Paperlogy-8ExtraBold.woff') format('woff');
+    font-display: swap;
+}
+
+/* 페이퍼로지 서체 가져오는 코드 */
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-1Thin.woff2') format('woff2');
+    font-display: swap;
+}
+/* 여기어때 잘난체 서체 가져오는 코드 */
+@font-face {
+    font-family: 'YeogiOttaeJalnan';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+/* 여기어때 잘난체 고딕 서체 가져오는 코드 */
+@font-face {
+    font-family: 'YeogiOttaeJalnanGothic';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_231029@1.1/JalnanGothic.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+*{margin: 0;padding: 0;text-decoration: none;list-style-type: none;}
+
+/* 인덱스 스타일 */
+.video_wrap{
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    z-index: 1;
+    margin: 0;
+}
+video{
+    min-width: 100%;
+    min-height: 100vh;
+    display: block;
+}
+.bt_00{
+    z-index: 10;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 67%;
+}
+/* 폰트 세팅 */
+.font01{
+    font-family: 'paperozi';
+}
+.font02{
+    font-family: 'YeogiOttaeJalnan';
+}
+.font03{
+    font-family: 'YeogiOttaeJalnanGothic';
+}
+/* a박스 첫번째 */
+.font04{
+    font-family: 'Paperlogy-7Bold';
+    font-size: 22px;
+}
+/* a박스 두번째 */
+.font05{
+    font-family: 'paperozi';
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+/* b박스 두번째 */
+.font06{
+    font-family: 'Paperlogy-3Light';
+    font-size: 22px;
+}
+/* b박스 첫번쨰,i박스 두번째,j박스 첫번째 서체정비*/
+.font07{
+    font-family: 'YeogiOttaeJalnan';
+    font-size: 23px;
+}
+/* 캐릭터 이름 서체정비 */
+.font08{
+    font-family: 'YeogiOttaeJalnan';
+    font-size: 36px;
+}
+/* 캐릭터 설명 서체정비 */
+.font09{
+    font-family: 'YeogiOttaeJalnanGothic';
+    font-size: 18px;
+}
+/* 캐릭터 특징 서체정비 */
+.font10{
+    font-family: 'Paperlogy-8ExtraBold';
+    font-size: 24px;
+    color: #EB2222;
+}
+/* 캐릭터 특징 설명 서체정비 */
+.font11{
+    font-family: 'Paperlogy-5Medium';
+    font-size: 15px;
+}
+
+
+/* 서브페이지 스타일 */
+.box{width: 100%;position: relative;}
+.a_box{height: 723px;background-image: url(img/a_bg.png); overflow: hidden;}
+.b_box{height: 627px;background-image: url(img/b_bg.png); overflow: hidden;}
+.c_box{height: 557px;background-image: url(img/c_bg.png);overflow: hidden;}
+.d_box{height: 557px;background-image: url(img/d_bg.png);overflow: hidden;}
+.e_box{height: 557px;background-image: url(img/e_bg.png);overflow: hidden;}
+.f_box{height: 557px;background-image: url(img/f_bg.png);overflow: hidden;}
+.g_box{height: 557px;background-image: url(img/g_bg.png);overflow: hidden;}
+.h_box{height: 557px;background-image: url(img/h_bg.png);overflow: hidden;}
+.i_box{height: 519px;background-image: url(img/i_bg.png);overflow: hidden;}
+.j_box{height: 358px;background-image: url(img/j_bg.png);overflow: hidden;}
+
+/* a박스 스타일 */
+.a_01{
+    color: white;
+    text-align: center;
+    padding: 60px 0px 13px 0px;
+    font-weight: 800;
+}
+.a_02{
+    border: 1.5px solid #ffffff;
+    width: 0;
+    height: 22px;
+    margin: auto;
+}
+.a_03{
+    color: white;
+    text-align: center;
+    padding: 13px 0px 0px 0px;
+}
+
+/* b박스 스타일 */
+.b_box > a > img{
+    display: block;
+    margin: auto;
+    padding: 53px 0px 0px 0px;
+}
+.b_01{
+    color: white;
+    text-align: center;
+    padding: 27px 0px 0px 0px;
+}
+.b_02{
+    text-align: center;
+    padding: 12px 0px 0px 0px;
+}
+.b_03{
+    color: white;
+    text-align: center;
+    padding: 13px;
+}
+
+/* c박스 : 짱구 */
+.c_01{
+    position: absolute;
+    width: 228px;
+    height: 348px;
+    background-image: url(img/c_02.png);
+    z-index: 20;
+    bottom: 0;
+}
+.c_02{
+    position: absolute;
+    width: 335px;
+    height: 487px;
+    background-color: white;
+    border-radius: 34px;
+    border: 6px solid #FF5959;
+    z-index: 10;
+    top: 35px;
+    left: 67px;
+}
+.c_02_01{
+    text-align: center;
+    margin-top: 17px;
+}
+.c_02_02{
+    text-align: center;
+    top: 10px;
+    color: #EB2222;
+}
+.c_02_03{
+    text-align: center;
+    top: 17px;
+}
+.c_02_04{
+    border: 0.5px solid black;
+    width: 0;
+    height: 111px;
+    margin-top: 12px;
+    margin-left: 215px;
+}
+.c_02_05{
+    margin-left: 195px;
+    margin-top: 11px;
+}
+.c_02_06{
+    text-align: center;
+    margin-left: 112px;
+    margin-top: 9px;
+}
+/* d박스 : 훈이 */
+.d_01{
+    position: absolute;
+    width: 257px;
+    height: 376px;
+    background-image: url(img/d_02.png);
+    z-index: 20;
+    bottom: 0;
+    right: 0;
+}
+.d_02{
+    position: absolute;
+    width: 335px;
+    height: 487px;
+    background-color: white;
+    border-radius: 34px;
+    border: 6px solid #00B683;
+    z-index: 10;
+    top: 35px;
+    left: 20px;
+}
+.d_02_01{
+    text-align: center;
+    margin-top: 14px;
+}
+.d_02_02{
+    text-align: center;
+    top: 10px;
+    color: #1D9B78;
+}
+.d_02_03{
+    text-align: center;
+    top: 17px;
+}
+.d_02_04{
+    border: 0.5px solid black;
+    width: 0;
+    height: 111px;
+    margin-top: 12px;
+    margin-left: 104px;
+}
+.d_02_05{
+    margin-left: 83px;
+    margin-top: 11px;
+}
+.d_02_06{
+    text-align: center;
+    margin-right: 145px;
+    margin-top: 9px;
+}
+/* e박스 : 유리 */
+.e_01{
+    position: absolute;
+    width: 230px;
+    height: 358px;
+    background-image: url(img/e_02.png);
+    z-index: 20;
+    bottom: 0;
+}
+.e_02{
+    position: absolute;
+    width: 335px;
+    height: 487px;
+    background-color: white;
+    border-radius: 34px;
+    border: 6px solid #FF9A8A;
+    z-index: 10;
+    top: 35px;
+    left: 67px;
+}
+.e_02_01{
+    text-align: center;
+    margin-top: 13px;
+}
+.e_02_02{
+    text-align: center;
+    top: 10px;
+    color: #EB2222;
+}
+.e_02_03{
+    text-align: center;
+    top: 17px;
+}
+.e_02_04{
+    border: 0.5px solid black;
+    width: 0;
+    height: 111px;
+    margin-top: 12px;
+    margin-left: 226px;
+}
+.e_02_05{
+    margin-left: 205px;
+    margin-top: 11px;
+}
+.e_02_06{
+    text-align: center;
+    margin-left: 118px;
+    margin-top: 9px;
+}
+/* f박스 : 맹구 */
+.f_01{
+    position: absolute;
+    width: 273px;
+    height: 392px;
+    background-image: url(img/f_02.png);
+    z-index: 20;
+    bottom: 0;
+    right: 0;
+}
+.f_02{
+    position: absolute;
+    width: 335px;
+    height: 487px;
+    background-color: white;
+    border-radius: 34px;
+    border: 6px solid #FFC23B;
+    z-index: 10;
+    top: 35px;
+    left: 20px;
+}
+.f_02_01{
+    text-align: center;
+    margin-top: 18px;
+}
+.f_02_02{
+    text-align: center;
+    top: 13px;
+    color: #EAB94F;
+}
+.f_02_03{
+    text-align: center;
+    top: 17px;
+}
+.f_02_04{
+    border: 0.5px solid black;
+    width: 0;
+    height: 111px;
+    margin-top: 11px;
+    margin-left: 91px;
+}
+.f_02_05{
+    margin-left: 69px;
+    margin-top: 11px;
+}
+.f_02_06{
+    text-align: center;
+    margin-right: 153px;
+    margin-top: 9px;
+}
+/* g박스 : 철수 */
+.g_01{
+    position: absolute;
+    width: 237px;
+    height: 363px;
+    background-image: url(img/g_02.png);
+    z-index: 20;
+    bottom: 0;
+}
+.g_02{
+    position: absolute;
+    width: 335px;
+    height: 487px;
+    background-color: white;
+    border-radius: 34px;
+    border: 6px solid #66A4D8;
+    z-index: 10;
+    top: 35px;
+    left: 67px;
+}
+.g_02_01{
+    text-align: center;
+    margin-top: 14px;
+}
+.g_02_02{
+    text-align: center;
+    top: 11px;
+    color: #2A79BB;
+}
+.g_02_03{
+    text-align: center;
+    top: 17px;
+}
+.g_02_04{
+    border: 0.5px solid black;
+    width: 0;
+    height: 121px;
+    margin-top: 13px;
+    margin-left: 239px;
+}
+.g_02_05{
+    margin-left: 218px;
+    margin-top: 11px;
+}
+.g_02_06{
+    text-align: center;
+    margin-left: 143px;
+    margin-top: 9px;
+}
+/* h박스 : 흰둥이 */
+.h_01{
+    position: absolute;
+    width: 261px;
+    height: 395px;
+    background-image: url(img/h_02.png);
+    z-index: 20;
+    bottom: 0;
+    right: 0;
+}
+.h_02{
+    position: absolute;
+    width: 335px;
+    height: 487px;
+    background-color: white;
+    border-radius: 34px;
+    border: 6px solid #A1A1A1;
+    z-index: 10;
+    top: 35px;
+    left: 20px;
+}
+.h_02_01{
+    text-align: center;
+    margin-top: 17px;
+}
+.h_02_02{
+    font-size: 33px;
+    text-align: center;
+    top: 13px;
+    color: #928E89;
+}
+.h_02_03{
+    text-align: center;
+    top: 6px;
+}
+.h_02_04{
+    border: 0.5px solid black;
+    width: 0;
+    height: 130px;
+    margin-top: 11px;
+    margin-left: 106px;
+}
+.h_02_05{
+    margin-left: 85px;
+    margin-top: 11px;
+}
+.h_02_06{
+    text-align: center;
+    margin-right: 122px;
+    margin-top: 9px;
+}
+
+/* i박스 스타일 */
+.i_01{
+    text-align: center;
+    font-size: 27px;
+    color: white;
+    filter: drop-shadow(4px -3px 3px #2A79BB);
+    padding: 30px 0px 0px 0px;
+}
+.i_02{
+    text-align: center;
+    padding: 12px 0px 0px 0px;
+}
+.i_03{
+    text-align: center;
+    color: white;
+    filter: drop-shadow(3px 3px 4px #2A79BB);
+    padding: 14px 0px 0px 0px;
+}
+
+/* j박스 스타일 */
+.j_01{
+    text-align: center;
+    padding: 90px 0px 0px 0px;
+}
+.j_02{
+    text-align: center;
+    width: 260px;
+    height: 53px;
+    background-color: #FFE7E7;
+    border-radius: 15px;
+    position: absolute;
+    z-index: 10;
+    top: 10px;
+    left: 85px;
+
+}
+.j_02_01{
+    display: flex;
+    justify-content: center;
+
+}
+.j_02_01_01{
+    width: 22px;
+    height: 22px;
+    padding-top: 16px;
+}
+.j_02_01_02{
+    width: 175px;
+    height: 22px;
+    font-size: 23px;
+    padding: 16px 0px 0px 5px;
+}
+.j_02_00{
+    width: 430px;
+    height: 190px;
+    margin: 0 auto;
+    position: relative;
+}
